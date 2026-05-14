@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+build/
+
+# production
+dist/
+
+# local env files
+.env
+.env*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun.lockb
+
+# testing and coverage
+coverage/
+playwright-report/
+test-results/
+
+# system/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# vercel
+.vercel/

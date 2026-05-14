@@ -1,0 +1,142 @@
+[
+  {
+    "id": "rosetta-stone",
+    "title": "Rosetta Stone is carved",
+    "description": "A decree in three scripts later unlocks the meaning of Egyptian hieroglyphs.",
+    "year": -196,
+    "category": "Ancient World"
+  },
+  {
+    "id": "colosseum-opens",
+    "title": "The Colosseum opens",
+    "description": "Rome celebrates the amphitheater with public games and spectacles.",
+    "year": 80,
+    "category": "Architecture"
+  },
+  {
+    "id": "magna-carta",
+    "title": "Magna Carta is sealed",
+    "description": "English barons force King John to accept limits on royal power.",
+    "year": 1215,
+    "category": "Politics"
+  },
+  {
+    "id": "printing-press",
+    "title": "Gutenberg prints the Bible",
+    "description": "Movable type accelerates the spread of books and ideas across Europe.",
+    "year": 1455,
+    "category": "Technology"
+  },
+  {
+    "id": "columbus",
+    "title": "Columbus reaches the Caribbean",
+    "description": "The voyage begins lasting contact between Europe and the Americas.",
+    "year": 1492,
+    "category": "Exploration"
+  },
+  {
+    "id": "telescope",
+    "title": "Galileo observes Jupiter's moons",
+    "description": "His telescope observations challenge the Earth-centered model of the cosmos.",
+    "year": 1610,
+    "category": "Science"
+  },
+  {
+    "id": "newton-principia",
+    "title": "Newton publishes Principia",
+    "description": "The laws of motion and universal gravitation reshape physics.",
+    "year": 1687,
+    "category": "Science"
+  },
+  {
+    "id": "american-declaration",
+    "title": "Declaration of Independence adopted",
+    "description": "The Continental Congress approves the founding document of the United States.",
+    "year": 1776,
+    "category": "Politics"
+  },
+  {
+    "id": "french-revolution",
+    "title": "The Bastille is stormed",
+    "description": "A Paris crowd attacks the fortress, becoming an enduring symbol of revolution.",
+    "year": 1789,
+    "category": "Revolution"
+  },
+  {
+    "id": "first-photo",
+    "title": "First surviving photograph is made",
+    "description": "Joseph Nicephore Niepce captures a permanent image from a window.",
+    "year": 1826,
+    "category": "Art & Media"
+  },
+  {
+    "id": "telephone",
+    "title": "Bell patents the telephone",
+    "description": "A practical voice communication device changes how people connect.",
+    "year": 1876,
+    "category": "Technology"
+  },
+  {
+    "id": "eiffel-tower",
+    "title": "Eiffel Tower opens",
+    "description": "Paris debuts its iron landmark for the Exposition Universelle.",
+    "year": 1889,
+    "category": "Architecture"
+  },
+  {
+    "id": "wright-flight",
+    "title": "Wright brothers fly at Kitty Hawk",
+    "description": "A powered, controlled airplane flight lasts twelve seconds and changes travel.",
+    "year": 1903,
+    "category": "Aviation"
+  },
+  {
+    "id": "penicillin",
+    "title": "Penicillin is discovered",
+    "description": "Alexander Fleming notices a mold that kills bacteria in his lab.",
+    "year": 1928,
+    "category": "Medicine"
+  },
+  {
+    "id": "moon-landing",
+    "title": "Apollo 11 lands on the Moon",
+    "description": "Humans walk on another world for the first time.",
+    "year": 1969,
+    "category": "Space"
+  },
+  {
+    "id": "world-wide-web",
+    "title": "World Wide Web goes public",
+    "description": "Tim Berners-Lee opens the web to broader use at CERN.",
+    "year": 1991,
+    "category": "Technology"
+  },
+  {
+    "id": "human-genome",
+    "title": "Human Genome Project draft is announced",
+    "description": "Scientists publish a working draft of the human genetic blueprint.",
+    "year": 2000,
+    "category": "Science"
+  },
+  {
+    "id": "iphone",
+    "title": "First iPhone is released",
+    "description": "A touchscreen smartphone helps define the modern mobile era.",
+    "year": 2007,
+    "category": "Technology"
+  },
+  {
+    "id": "higgs-boson",
+    "title": "Higgs boson discovery is announced",
+    "description": "CERN experiments report evidence for the long-predicted particle.",
+    "year": 2012,
+    "category": "Science"
+  },
+  {
+    "id": "jwst-images",
+    "title": "First full-color JWST images released",
+    "description": "The telescope shares crisp views of distant galaxies and stellar nurseries.",
+    "year": 2022,
+    "category": "Space"
+  }
+]
